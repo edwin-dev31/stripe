@@ -1,0 +1,255 @@
+{
+  "status": "success",
+  "products": [
+    {
+      "id": "ideaCentre-3i-27-aio-7ma-gen-black",
+      "name": "IdeaCentre 3i 27\" AIO 7ma Gen - Black",
+      "image": "https://picsum.photos/id/1/200/300",
+      "discount": 38,
+      "price": {
+        "original": 3199901,
+        "current": 2260881,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 10,
+        "status": "disponible"
+      },
+      "rating": {
+        "value": 4.5,
+        "max": 5,
+        "reviews_count": 124
+      },
+      "actions": {
+        "favorite": true,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "thinkpad-x1-carbon-11th-gen",
+      "name": "ThinkPad X1 Carbon 11th Gen - Gray",
+      "image": "https://picsum.photos/id/8/200/300",
+      "discount": 25,
+      "price": {
+        "original": 5699900,
+        "current": 4274925,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 5,
+        "status": "pocas unidades"
+      },
+      "rating": {
+        "value": 4.8,
+        "max": 5,
+        "reviews_count": 256
+      },
+      "actions": {
+        "favorite": true,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "yoga-9i-14-2-in-1-laptop",
+      "name": "Yoga 9i 14\" 2-in-1 Laptop - Shadow Black",
+      "image": "https://picsum.photos/id/20/200/300",
+      "discount": 15,
+      "price": {
+        "original": 4899900,
+        "current": 4164915,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 15,
+        "status": "disponible"
+      },
+      "rating": {
+        "value": 4.6,
+        "max": 5,
+        "reviews_count": 189
+      },
+      "actions": {
+        "favorite": false,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "legion-5-pro-gaming-laptop",
+      "name": "Legion 5 Pro 16\" Gaming Laptop - Storm Gray",
+      "image": "https://picsum.photos/id/36/200/300",
+      "discount": 20,
+      "price": {
+        "original": 6299900,
+        "current": 5039920,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 3,
+        "status": "pocas unidades"
+      },
+      "rating": {
+        "value": 4.7,
+        "max": 5,
+        "reviews_count": 312
+      },
+      "actions": {
+        "favorite": true,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "thinkbook-15-gen-4",
+      "name": "ThinkBook 15 Gen 4 - Mineral Gray",
+      "image": "https://picsum.photos/id/45/200/300",
+      "discount": 10,
+      "price": {
+        "original": 2799900,
+        "current": 2519910,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 25,
+        "status": "disponible"
+      },
+      "rating": {
+        "value": 4.3,
+        "max": 5,
+        "reviews_count": 76
+      },
+      "actions": {
+        "favorite": false,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "ideapad-gaming-3-15",
+      "name": "IdeaPad Gaming 3 15\" - Onyx Grey",
+      "image": "https://picsum.photos/id/60/200/300",
+      "discount": 30,
+      "price": {
+        "original": 3599900,
+        "current": 2519930,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 8,
+        "status": "disponible"
+      },
+      "rating": {
+        "value": 4.4,
+        "max": 5,
+        "reviews_count": 143
+      },
+      "actions": {
+        "favorite": true,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "thinkstation-p350-workstation",
+      "name": "ThinkStation P350 Workstation - Black",
+      "image": "https://picsum.photos/id/75/200/300",
+      "discount": 12,
+      "price": {
+        "original": 7899900,
+        "current": 6951912,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 2,
+        "status": "pocas unidades"
+      },
+      "rating": {
+        "value": 4.9,
+        "max": 5,
+        "reviews_count": 67
+      },
+      "actions": {
+        "favorite": true,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "tab-m10-hd-2nd-gen",
+      "name": "Tab M10 HD 2nd Gen - Iron Gray",
+      "image": "https://picsum.photos/id/90/200/300",
+      "discount": 25,
+      "price": {
+        "original": 899900,
+        "current": 674925,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 30,
+        "status": "disponible"
+      },
+      "rating": {
+        "value": 4.2,
+        "max": 5,
+        "reviews_count": 234
+      },
+      "actions": {
+        "favorite": false,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "thinkvision-p27h-2k-monitor",
+      "name": "ThinkVision P27h 2K Monitor - Black",
+      "image": "https://picsum.photos/id/120/200/300",
+      "discount": 18,
+      "price": {
+        "original": 1599900,
+        "current": 1311918,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 12,
+        "status": "disponible"
+      },
+      "rating": {
+        "value": 4.5,
+        "max": 5,
+        "reviews_count": 89
+      },
+      "actions": {
+        "favorite": true,
+        "buy_now": true
+      }
+    },
+    {
+      "id": "loq-15irh8-gaming-laptop",
+      "name": "LOQ 15IRH8 Gaming Laptop - Luna Grey",
+      "image": "https://picsum.photos/id/15/200/300",
+      "discount": 22,
+      "price": {
+        "original": 4299900,
+        "current": 3353922,
+        "currency": "COP",
+        "label": "Precio finales"
+      },
+      "availability": {
+        "units": 6,
+        "status": "disponible"
+      },
+      "rating": {
+        "value": 4.6,
+        "max": 5,
+        "reviews_count": 98
+      },
+      "actions": {
+        "favorite": false,
+        "buy_now": true
+      }
+    }
+  ]
+}
